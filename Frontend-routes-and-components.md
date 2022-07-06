@@ -1,9 +1,14 @@
 * `/`
    - `Eats`
-*`/login`
+* `/login`
    - `SessionForm`
-*`signup`
+* `signup`
    - `SessionForm`
-*`/food/`
-   - `FoodComponent`
-     -`FoodIndexItem`
+* `/restaurants`
+   - `RestaurantsComponent`
+* `/restaurants/:restaurantId`
+   - `RestaurantDetailComponent`
+* `/restaurants/:restaurantId/direction`
+  -  `MapComponent`
+
+     
