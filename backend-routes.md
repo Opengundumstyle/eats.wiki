@@ -1,14 +1,24 @@
 ###  HTML
   * `GET/` -`StaticPagesController#root`
 ### API Endpoints
-   #### `users`
-     *`GET /api/users`  - returns the user information of displayed chirps and for the User Search feature
 
-     * `POST /api/users`  - sign up
+   #### `user`
+   
+  * `GET/api/user` - returns the user information of displayed chirps and for the User Search feature
+  * `POST/api/user` - sign up
+  * `DELETE/api/user/food` - remove food from food-collection
+  
    #### `session`
-     
-   #### `comments`
+  * `POST/api/session`  - log in
+  * `DELETE/api/session`  - log out
 
-   #### `likes`
+   #### `restaurants`
+  * `GET/api/restaurants` - find restaurants by categories
+  * `GET/api/restaurants/:id` - returns restaurant details
+  
+ 
+
+
+
 
   
