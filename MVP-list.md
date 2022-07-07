@@ -23,8 +23,8 @@ Eats, a yelp clone, is a food recommendation application that allows users to fi
 * show write review button
 * Mark reviews funny, cool, useful etc
 #### 6.Map - Google Maps (1 day)
-*local current user geolocation
-*direct user to restaurant location
+* local current user geolocation
+* direct user to restaurant location
 #### 7.reviews (2 days)
 * able to upload comments
 * able to give rating from 1 to 5
