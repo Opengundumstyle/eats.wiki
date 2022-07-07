@@ -3,11 +3,11 @@
 ### API Endpoints
 
    #### `users`
-   
-  * `GET/api/user` - returns the user information of displayed chirps and for the User Search feature
-  * `POST/api/user` - sign up
-  * `DELETE/api/user/food` - remove food from food collection
-  * `PATCH/api/user/food` - add food to food collection
+
+  * `GET/api/users` - returns the user informations within business page
+  * `GET/api/user/:id` -return a singular user information on business page
+  * `POST/api/users` - sign up
+  
   
    #### `sessions`
   * `POST/api/session`  - log in
@@ -17,7 +17,11 @@
   * `GET/api/businesses` - find restaurants by categories
   * `GET/api/businesses/:id` - returns restaurant details
   
- 
+   #### `reviews`
+  * `Get/api/businesses/:id/reviews` - display all reviews from on business detail page
+  * `POST /api/businesses/:id/reviews` -create review in business page
+  * `PATCH /api/reviews/:id` - edit review for current user
+  * `DELETE /api/reviews/:id` - delete review for current user
 
 
 
