@@ -81,9 +81,16 @@
                    },
              },
   errors:{
-            }
-        
-       
+      login: ["Incorrect username/password combination"],
+      searchBar: ["search cannot be blank"],
+           },
+   ui: {
+    loading: true/false,
+    modal: true/false
+   },
+    session: { 
+       loggedIN:true
+       currentUserId: 25 }
     }
 
 ```
