@@ -25,7 +25,6 @@
 |------------|-----------|--------|
 |`id`        |integer    |not null, primary key|
 |`business_name`  |string     |not null, indexed, unique|
-|`geolocation`  |string     |not null, indexed, unique|
 |`email`     |string     |not null, indexed, unique|
 |`phone`     |string     |not null, indexed, unique|
 
@@ -45,7 +44,7 @@
 |`id`        |integer    |not null, primary key|
 |`user_id`        |integer    |not null, primary key|
 |`business_id`    |integer    |not null, primary key|
-|`title`        |string  |not null|
+|`rating`        |string  |not null|
 |`body`         |text    |not null|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
@@ -55,15 +54,4 @@
 * belongs_to user
 * belongs_to business
 
-## `likes`
 
-|column name | data type | details|
-|------------|-----------|--------|
-|`id`        |integer    |not null, primary key|
-|`user_id`        |integer    |not null, primary key|
-|`created_at`|datetime|not null|
-|`updated_at`|datetime|not null|
-
-* `user_id` references `users`
-* index on [business_id, :user_id], unique: true
-* belongs_to user
