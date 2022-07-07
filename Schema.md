@@ -24,9 +24,15 @@
 |column name | data type | details|
 |------------|-----------|--------|
 |`id`        |integer    |not null, primary key|
-|`business_name`  |string     |not null, indexed, unique|
-|`email`     |string     |not null, indexed, unique|
-|`phone`     |string     |not null, indexed, unique|
+|`title`  |string     |not null, indexed, unique|
+|`address`  |string     |not null, indexed, unique|
+|`top_review`  |string     |--|
+|`categories`  |string     |not null|
+|`hours`  |string     |not null|
+|`rating`  |string     |not null|
+|`website`  |string     |--|
+|`email`     |string     |--|
+|`phone`     |string     |--|
 
 
 
