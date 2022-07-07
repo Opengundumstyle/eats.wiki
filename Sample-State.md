@@ -1,7 +1,7 @@
 ```
    {
      entities:{
-        Business:{
+        Businesses:{
                 1:{ 
                     id: 1,
                     title: 'Popeyes',
@@ -42,7 +42,7 @@
                     }
                } , 
 
-          User:{
+          Users:{
                   1:{
                      id:1,
                      username:'Brian666',
