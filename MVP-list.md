@@ -2,14 +2,16 @@ Eats, a yelp clone, is a food recommendation application that allows users to fi
 
 #### 1.Hosting on Heroku(7/5/2022)
 
-#### 2.Business Page
+#### 2.User Auth
 
-#### 3.Search/Filters - CRUD
+#### 3.Business Page
 
-#### 4.Map - Google Maps
+#### 4.Search/Filters - CRUD
 
-#### 5.Mark reviews funny, cool, useful etc.
+#### 5.Map - Google Maps
 
 #### 6.Profile
 
-#### 7.Friends
+#### 7.Friends (Bonus)
+
+#### 8.Mark reviews funny, cool, useful etc. (Bonus)
