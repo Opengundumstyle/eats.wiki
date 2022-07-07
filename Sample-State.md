@@ -40,9 +40,9 @@
                     phone: '415-666-6666',
                     email: 'kfc@email.com'
                     }
-                      } , 
+               } , 
 
-              User:{
+          User:{
                   1:{
                      id:1,
                      username:'Brian666',
@@ -55,10 +55,10 @@
                     email: 'stella58@gmail.com',
                     reviews:[4,6,12]
                     },
-                  },
+             },
         
         
-              reviews:{
+         reviews:{
                     1:{
                         id: 1,
                         userId:1,
