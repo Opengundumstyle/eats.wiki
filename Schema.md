@@ -34,13 +34,10 @@
 |`email`     |string     |--|
 |`phone`     |string     |--|
 
-
-
 * index on `title`
 * index on `email, unique: true`
 * index on `phone, unique: true`
 * `has_many reviews`
-
 
 
 ## `reviews`
