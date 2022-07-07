@@ -50,9 +50,9 @@
                      reviews:[1,2,3]
                    },
                  2:{
-                    id:1,
-                    username:'Brian666',
-                    email: 'brian666@gmail.com',
+                    id:2,
+                    username:'Foodie234',
+                    email: 'stella58@gmail.com',
                     reviews:[4,6,12]
                     },
                   },
