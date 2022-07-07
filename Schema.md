@@ -36,7 +36,7 @@
 
 
 
-* index on `business_name`
+* index on `title`
 * index on `email, unique: true`
 * index on `phone, unique: true`
 * `has_many reviews`
