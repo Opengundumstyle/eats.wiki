@@ -14,4 +14,5 @@
 * `/restaurants/:restaurantId/direction`
   -  `MapComponent`
 
-     
+*  `/users/:id`
+   -  `UserComponent`
