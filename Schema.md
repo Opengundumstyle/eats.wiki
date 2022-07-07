@@ -25,6 +25,7 @@
 |------------|-----------|--------|
 |`id`        |integer    |not null, primary key|
 |`business_name`  |string     |not null, indexed, unique|
+|`geolocation`  |string     |not null, indexed, unique|
 |`email`     |string     |not null, indexed, unique|
 |`phone`     |string     |not null, indexed, unique|
 
