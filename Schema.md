@@ -27,7 +27,6 @@
 |`title`  |string     |not null, indexed, unique|
 |`address`  |string     |not null, indexed, unique|
 |`hours`  |string     |not null|
-|`rating`  |string     |not null|
 |`website`  |string     |--|
 |`email`     |string     |--|
 |`phone`     |string     |--|
