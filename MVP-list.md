@@ -10,27 +10,24 @@ Eats, a yelp clone, is a food recommendation application that allows users to fi
 * display basic business info and profile base on users
 * show categories 
 * display search bar
-* display restaurants recommendation base on  facebook friends(Bonus)
+* display detail restaurants detail, rating, reviews, open hour..etc
+* display food image 
+* display map
 #### 4.Search/Filters  (3 days)
 * display past search history when hover
 * able to search by categories
 * autocomplete
 * redirect to detail restaurant page after request
-#### 5. Restaurant Page (2 day)
-* display detail restaurants detail, rating, reviews, open hour..etc
-* display food image 
-* display map
-* show write review button
-* Mark reviews funny, cool, useful etc
-#### 6.Map - Google Maps (1 day)
+#### 5.Map - Google Maps (1 day)
 * local current user geolocation
 * direct user to restaurant location
-#### 7.reviews (2 days)
+#### 6.reviews (2 days)
 * able to upload comments
 * able to give rating from 1 to 5
 * edit review
 * upload image
 * users can write reviews and ratings that will affect the overall rating of a business
+* Mark reviews funny, cool, useful etc
+#### 7. README production (1/2 day)
 #### 8.Friends (Bonus)
 * add friends on yelp by username
-#### 9. README production (1/2 day)
