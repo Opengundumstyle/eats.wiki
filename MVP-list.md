@@ -6,7 +6,7 @@ Eats, a yelp clone, is a food recommendation application that allows users to fi
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (comments & likes)
-#### 3.Home Page (2days)
+#### 3.Business Page (2days)
 * display basic business info and profile base on users
 * show categories 
 * display search bar
