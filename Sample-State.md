@@ -5,7 +5,6 @@
                 1:{ 
                     id: 1,
                     title: 'Popeyes',
-                    rating: 4,
                     categories: 'fried chicken',
                     price: '$',
                     hours: '10am - 11pm',
@@ -23,12 +22,11 @@
                     categories: 'fried chicken',
                     price:'$',
                     hours: '10am - 6pm' ,
-                    top_Review:'This is better than popeyes ',
+                    top_Review:'This is better than popeyes',
                     phone: '415-666-6666',
                     website:'jolibee.com',
                     email: null
                     },
-
                 3:{
                     id: 3,
                     title: 'KFC',
