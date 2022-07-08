@@ -16,8 +16,8 @@
   * `GET/api/businesses/:id` - returns restaurant details
   
    #### `reviews`
-  * `Get/api/businesses/:id/reviews` - display all reviews from on business detail page
-  * `POST /api/businesses/:id/reviews` -create review in business page
+
+  * `POST /api/reviews` -create review in business page
   * `PATCH /api/reviews/:id` - edit review for current user
   * `DELETE /api/reviews/:id` - delete review for current user
 
