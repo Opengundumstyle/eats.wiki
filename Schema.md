@@ -26,8 +26,6 @@
 |`id`        |integer    |not null, primary key|
 |`title`  |string     |not null, indexed, unique|
 |`address`  |string     |not null, indexed, unique|
-|`top_review`  |string     |--|
-|`categories`  |string     |not null|
 |`hours`  |string     |not null|
 |`rating`  |string     |not null|
 |`website`  |string     |--|
@@ -38,7 +36,7 @@
 * index on `email, unique: true`
 * index on `phone, unique: true`
 * `has_many reviews`
-
+* `has_many categories through tag`
 
 ## `reviews`
 
@@ -57,4 +55,18 @@
 * belongs_to user
 * belongs_to business
 
+## `tags`
+|column name | data type | details|
+|------------|-----------|--------|
+|`id`        |integer    |not null, primary key|
+|`category_id`        |integer    |not null, primary key|
+|`business_id`        |integer    |not null, primary key|
 
+
+## `categories`
+|column name | data type | details|
+|------------|-----------|--------|
+|`id`        |integer    |not null, primary key|
+|`category`        |integer    |not null, primary key|
+
+* `has_many businesses through tag`
