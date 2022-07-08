@@ -4,8 +4,6 @@
 
    #### `users`
 
-  * `GET/api/users` - returns the user informations within business page
-  * `GET/api/user/:id` -return a singular user information on business page
   * `POST/api/users` - sign up
   
   
